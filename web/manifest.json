@@ -1,6 +1,6 @@
 {
-    "name": "hspt_app",
-    "short_name": "hspt_app",
+    "name": "효성파워텍",
+    "short_name": "효성파워텍",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

@@ -21,7 +21,7 @@ class _HsptAppState extends State<HsptApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'hspt_app',
+      title: '효성파워텍',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF2457C5)),
